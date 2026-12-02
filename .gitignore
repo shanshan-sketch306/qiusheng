@@ -1,0 +1,16 @@
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# 打包产物
+*.zip
+dist/
+
+# 本地临时目录
+_tmp*/
+.screenshots/
+.trae-html-share-packages/
+qiusheng-profile/
